@@ -8,7 +8,7 @@
         content="width=device-width, initial-scale=1"
     >
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-
+    
     <title>sapphire - circuit simulator</title>
     <style>
         html, body {
@@ -26,12 +26,12 @@
             height: 100%;
         }
     </style>
-<link rel="modulepreload" href="/sapphire-web/sapphire-87e93ad4bbce289a.js" crossorigin="anonymous" integrity="sha384-h2gboMPHrx9iYgL33/GrBo6u3/+epdLhUyhjlXJkpXeTB4XyATEx9JWpnHkpp6nb"><link rel="preload" href="/sapphire-web/sapphire-701ee362b337566a_bg.wasm" crossorigin="anonymous" integrity="sha384-r2spUJv0YJuAn3cWvNf4kYk/eMHRDkXsGYzG1NfG1Qh5B/b1olyniFqRKNT0VMy1" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="/sapphire-web/sapphire-87e93ad4bbce289a.js" crossorigin="anonymous" integrity="sha384-h2gboMPHrx9iYgL33/GrBo6u3/+epdLhUyhjlXJkpXeTB4XyATEx9JWpnHkpp6nb"><link rel="preload" href="/sapphire-web/sapphire-99b6e6ceec767040_bg.wasm" crossorigin="anonymous" integrity="sha384-2epMaaTP3zIlvsmteSZyDrkFkK3S1k+0oD58O1b9BoxentgRO2lDq3CS4g490cB4" as="fetch" type="application/wasm"></head>
 <body>
-
+    
 <script type="module">
 import init, * as bindings from '/sapphire-web/sapphire-87e93ad4bbce289a.js';
-const wasm = await init({ module_or_path: '/sapphire-web/sapphire-701ee362b337566a_bg.wasm' });
+const wasm = await init({ module_or_path: '/sapphire-web/sapphire-99b6e6ceec767040_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -40,7 +40,7 @@ window.wasmBindings = bindings;
 dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
 
 </script>
-
+    
 </body>
 </html>
-<!--Commit: 291bcc5-->
+<!--Commit: 6482285-->
