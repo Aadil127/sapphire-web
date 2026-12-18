@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1"
+    >
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <title>sapphire - circuit simulator</title>
+    <style>
+        html, body {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #202020;
+        }
+
+        body > canvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+<link rel="modulepreload" href="/sapphire-web/sapphire-ce5bc734dcc09519.js" crossorigin="anonymous" integrity="sha384-u6yg0jkvcZ/bpV9QcMecCaiCPpeQkRRsnCfCev+l9A9numK0x7PDX+wy1nidK+/e"><link rel="preload" href="/sapphire-web/sapphire-f1c06c9f54e4f428_bg.wasm" crossorigin="anonymous" integrity="sha384-odytjUeHd7wy1BGoE/C5l0QyqxIPiyO0X2p+6S9x8d8wwE6ob+NPJUU4y2ACoYeq" as="fetch" type="application/wasm"></head>
+<body>
+
+<script type="module">
+import init, * as bindings from '/sapphire-web/sapphire-ce5bc734dcc09519.js';
+const wasm = await init({ module_or_path: '/sapphire-web/sapphire-f1c06c9f54e4f428_bg.wasm' });
+
+
+window.wasmBindings = bindings;
+
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script>
+
+</body>
+</html>
+<!--Commit: 6e7eeb9-->
